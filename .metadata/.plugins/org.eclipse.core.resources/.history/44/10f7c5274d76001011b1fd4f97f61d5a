@@ -1,0 +1,19 @@
+package com.spring.mvc_mybatis.ch02.dto;
+
+public class BoardDTO {
+	
+	private int boardNum;
+	private String boardTitle;
+	private String boardContent;
+//	private int userId;	//fk
+	
+	public BoardDTO() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+}
+//board_num    NUMBER(3) PRIMARY KEY,
+//board_title  VARCHAR2(50),
+//board_content VARCHAR2(100),
+//user_id 	 NUMBER(2),

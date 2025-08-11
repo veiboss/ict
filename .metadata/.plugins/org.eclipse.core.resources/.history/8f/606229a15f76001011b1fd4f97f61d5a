@@ -1,0 +1,8 @@
+package com.spring.mvc_mybatis.ch03.dao;
+
+public class Snippet {
+	public static void main(String[] args) {
+		getSearchInfo_1
+	}
+}
+

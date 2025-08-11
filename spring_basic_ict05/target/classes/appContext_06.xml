@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- <bean id="tv" class="spring.mvc.basic_ict05.ch04.SamsungTV"/>디폴트 생성자 -->
+	
+	<!-- 매개변수 생성자 호출 -->
+	<!-- SamsungTV tv = new Samsung(spring.mvc.basic_ict05.ch04.SamsungTV , samsung, 1200000); -->
+	<!-- 매개변수 생성자 index 생략시 순서대로 생략 안하면 정확하게 index의 순서값을 지정 -->
+	<!-- Setter Injection -->
+	<bean id="tv" class="spring.mvc.basic_ict05.ch06.SamsungTV">
+		<property name="sony" ref="sony"/>
+		<property name="brand" value="samsung"/>
+		<property name="price" value="1200000"/>
+	</bean>
+	<!-- SonySpeaker sony = new SonySpeaker(); -->
+	<bean id="sony" class="spring.mvc.basic_ict05.ch06.SonySpeaker"/>
+	<!--  -->
+	
+</beans>

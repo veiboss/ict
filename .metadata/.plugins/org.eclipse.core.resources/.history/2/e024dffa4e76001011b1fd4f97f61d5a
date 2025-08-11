@@ -1,0 +1,6 @@
+package com.spring.mvc_mybatis.ch02.dao;
+
+public interface userDAO_ch2 {
+
+	public void getBoardInfo_1
+}

@@ -1,0 +1,14 @@
+package com.spring.aop_ict05.basic;
+
+import org.springframework.context.support.AbstractApplicationContext;
+import org.springframework.context.support.GenericXmlApplicationContext;
+
+public class Main {
+	public static void main(String[] args) {
+		
+		AbstractApplicationContext ctx = 
+				new GenericXmlApplicationContext("aopContext_01.xml");
+		
+		Member member = (Member)ctx.getBean("member");
+	}
+}

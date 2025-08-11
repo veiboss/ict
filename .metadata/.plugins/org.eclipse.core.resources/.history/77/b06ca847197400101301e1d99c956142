@@ -1,0 +1,26 @@
+package com.spring.mvc_mybatis.dao;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public class UserDAOImpl_ch1 implements UserDAO_ch1 {
+	
+	@Autowired
+	private SqlSessionTemplate sqlSession;
+
+	@Override
+	public List<UserDTO> getAddressInfo_1() {
+		System.out.println("DAO - getAddressInfo_1");
+		
+		return null;
+	}
+
+	@Override
+	public List<UserDTO> getAddressInfo_2() {
+		System.out.println("DAO - getAddressInfo_2");
+		
+		return null;
+	}
+	
+}

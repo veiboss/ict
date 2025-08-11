@@ -1,0 +1,6 @@
+package com.spring.mvc_mybatis.ch02.service;
+
+public interface userService_ch2 {
+	
+	public void getBoardInfo_1<HttpServletRequest request >
+}	

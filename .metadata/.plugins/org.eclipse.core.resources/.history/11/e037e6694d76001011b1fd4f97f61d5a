@@ -1,0 +1,56 @@
+package com.spring.mvc_mybatis.ch02.dto;
+
+import java.util.Date;
+
+//1:다 => UserDTO_2(부모) : boardDTO(자식T) => user 1명이 주소 여러개를 가지고 있다.(1:다관계)
+public class UserDTO_2 {
+	
+	
+	public UserDTO_2() {
+		super();
+	}
+	
+	public UserDTO_2(int userId, String userName, Date regDate, BoardDTO_2 boardDTO) {
+		super();
+		this.userId = userId;
+		this.userName = userName;
+		this.regDate = regDate;
+		this.boardDTO_2 = boardDTO_2;
+	}
+
+	// 멤버변수
+	private int userId;
+	private String userName;
+	private Date regDate;
+	private BoardDTO_2 boardDTO_2;
+	public int getUserId() {
+		return userId;
+	}
+	public void setUserId(int userId) {
+		this.userId = userId;
+	}
+	public String getUserName() {
+		return userName;
+	}
+	public void setUserName(String userName) {
+		this.userName = userName;
+	}
+	public Date getRegDate() {
+		return regDate;
+	}
+	public void setRegDate(Date regDate) {
+		this.regDate = regDate;
+	}
+
+
+	@Override
+	public String toString() {
+		return "UserDTO [userId=" + userId + ", userName=" + userName + ", regDate=" + regDate]";
+	}
+	
+	
+}
+
+//user_id 	NUMBER(2) PRIMARY KEY,
+//user_name   VARCHAR2(30),
+//reg_date    DATE

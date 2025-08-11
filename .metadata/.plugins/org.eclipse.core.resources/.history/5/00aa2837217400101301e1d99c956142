@@ -1,0 +1,21 @@
+package com.spring.mvc_mybatis.controller;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+
+import com.spring.mvc_mybatis.HomeController;
+import com.spring.mvc_mybatis.ch01.service.UserServiceImpl_ch1;
+
+
+@Controller
+public class MyBatisController {
+	private static final Logger logger = LoggerFactory.getLogger(HomeController.class);
+	
+	@Autowired
+	private UserServiceImpl_ch1 service1;
+	
+	
+	
+}

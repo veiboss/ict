@@ -1,0 +1,15 @@
+package com.spring.mvc_mybatis.dao.copy;
+
+import java.util.List;
+
+import com.spring.mvc_mybatis.dto.UserDTO;
+
+public interface UserDAO_ch1 {
+
+	
+	public List<UserDTO> getAddressInfo_1();
+	
+	public List<UserDTO> getAddressInfo_2();
+	
+}
+

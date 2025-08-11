@@ -1,0 +1,7 @@
+package com.spring.mvc_mybatis.service;
+
+public interface UserService_ch1 {
+
+	public void getAddressInfo_1(HttpServletRequest request, HttpServletResponse response, Model model);	
+	
+}

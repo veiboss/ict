@@ -1,0 +1,20 @@
+package com.spring.mvc_mybatis.ch01.dto;
+
+import oracle.sql.DATE;
+
+//1:1 => UserDTO(부모) : AddressDTO(자식T) => user 1명이 주소 한개를 가지고 있다.(1:1관계)
+public class UserDTO {
+	
+	// 멤버변수
+	private int userid;
+	private String username;
+	private DATE regdate;
+	private AddressDTO addressDTO;
+	private BoardDTO boardDTO;
+	
+	
+}
+
+//user_id 	NUMBER(2) PRIMARY KEY,
+//user_name   VARCHAR2(30),
+//reg_date    DATE

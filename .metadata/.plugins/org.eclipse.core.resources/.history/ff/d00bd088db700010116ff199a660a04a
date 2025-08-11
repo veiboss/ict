@@ -1,0 +1,121 @@
+package spring.mvc.spring_pj_ict05.dto;
+
+import java.sql.Date;
+
+public class ProductDTO {
+
+	private int pdNo;			// �긽�뭹踰덊샇
+	private String pdName;  	// �긽�뭹紐�
+	private String pdBrand;		// �긽�뭹釉뚮옖�뱶
+	private String pdImg;		// �긽�뭹�씠誘몄�
+	private String pdCategory;	// �긽�뭹移댄뀒怨좊━
+	private String pdContent;	// �긽�뭹�꽕紐�
+	private int pdPrice;		// �긽�뭹媛�寃�
+	private int pdQuantity;		// �긽�뭹�벑濡� �닔�웾
+	private String pdStatus;	// �긽�뭹�긽�깭肄붾뱶
+	private Date pdIndate;		// �긽�뭹�벑濡앹씪
+	
+	public ProductDTO() {}
+
+	public ProductDTO(int pdNo, String pdName, String pdBrand, String pdImg, String pdCategory, String pdContent,
+			int pdPrice, int pdQuantity, String pdStatus, Date pdIndate) {
+		this.pdNo = pdNo;
+		this.pdName = pdName;
+		this.pdBrand = pdBrand;
+		this.pdImg = pdImg;
+		this.pdCategory = pdCategory;
+		this.pdContent = pdContent;
+		this.pdPrice = pdPrice;
+		this.pdQuantity = pdQuantity;
+		this.pdStatus = pdStatus;
+		this.pdIndate = pdIndate;
+	}
+
+	public int getPdNo() {
+		return pdNo;
+	}
+
+	public void setPdNo(int pdNo) {
+		this.pdNo = pdNo;
+	}
+
+	public String getPdName() {
+		return pdName;
+	}
+
+	public void setPdName(String pdName) {
+		this.pdName = pdName;
+	}
+
+	public String getPdBrand() {
+		return pdBrand;
+	}
+
+	public void setPdBrand(String pdBrand) {
+		this.pdBrand = pdBrand;
+	}
+
+	public String getPdImg() {
+		return pdImg;
+	}
+
+	public void setPdImg(String pdImg) {
+		this.pdImg = pdImg;
+	}
+
+	public String getPdCategory() {
+		return pdCategory;
+	}
+
+	public void setPdCategory(String pdCategory) {
+		this.pdCategory = pdCategory;
+	}
+
+	public String getPdContent() {
+		return pdContent;
+	}
+
+	public void setPdContent(String pdContent) {
+		this.pdContent = pdContent;
+	}
+
+	public int getPdPrice() {
+		return pdPrice;
+	}
+
+	public void setPdPrice(int pdPrice) {
+		this.pdPrice = pdPrice;
+	}
+
+	public int getPdQuantity() {
+		return pdQuantity;
+	}
+
+	public void setPdQuantity(int pdQuantity) {
+		this.pdQuantity = pdQuantity;
+	}
+
+	public String getPdStatus() {
+		return pdStatus;
+	}
+
+	public void setPdStatus(String pdStatus) {
+		this.pdStatus = pdStatus;
+	}
+
+	public Date getPdIndate() {
+		return pdIndate;
+	}
+
+	public void setPdIndate(Date pdIndate) {
+		this.pdIndate = pdIndate;
+	}
+
+	@Override
+	public String toString() {
+		return "ProductDTO [pdNo=" + pdNo + ", pdName=" + pdName + ", pdBrand=" + pdBrand + ", pdImg=" + pdImg
+				+ ", pdCategory=" + pdCategory + ", pdContent=" + pdContent + ", pdPrice=" + pdPrice + ", pdQuantity="
+				+ pdQuantity + ", pdStatus=" + pdStatus + ", pdIndate=" + pdIndate + "]";
+	}
+	
+}

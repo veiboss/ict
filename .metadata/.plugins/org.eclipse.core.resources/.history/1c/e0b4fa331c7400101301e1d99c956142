@@ -1,0 +1,5 @@
+package com.spring.mvc_mybatis.ch01.dto;
+
+public class AddressDTO {
+
+}
