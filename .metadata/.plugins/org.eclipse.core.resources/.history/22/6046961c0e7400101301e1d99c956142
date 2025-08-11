@@ -1,0 +1,5 @@
+package com.spring.mvc_mybatis.dao;
+
+public class UserDAOImpl_ch1 {
+
+}

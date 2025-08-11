@@ -1,0 +1,46 @@
+package spring.mvc.spring_pj_ict05.dao;
+
+import java.util.List;
+import java.util.Map;
+
+import spring.mvc.spring_pj_ict05.dto.ProductDTO;
+
+public class ProductDAOImpl implements ProductDAO{
+
+	@Override
+	public int productInsert(ProductDTO dto) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public int productCnt() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public List<ProductDTO> productList(Map<String, Object> map) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public ProductDTO productDetail(int pdNo) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public int productUpdate(ProductDTO dto) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public int productDelete(int pdNo) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

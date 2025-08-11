@@ -1,0 +1,26 @@
+package spring.mvc.spring_pj_ict05.dao;
+
+import org.apache.taglibs.standard.lang.jstl.test.beans.PublicBean1;
+
+public interface ProductDAO {
+
+	// 상품 등록
+	public void productInsert(?);
+	
+	//상품 개수
+	public int productCnt();
+	
+	// 상품 목록
+	public ? productList(Map map);
+	
+	// 상품 상세페이지
+	public ? productDeatail(?); 
+	
+	// 상품 수정
+	public void productUpdate(?); 
+	
+	// 상품 삭제
+	public void productDelete(?);
+	
+	
+}

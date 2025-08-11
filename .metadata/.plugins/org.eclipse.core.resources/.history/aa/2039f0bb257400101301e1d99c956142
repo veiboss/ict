@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<!DOCTYPE mapper
+	  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+	  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+	  
+	 <mapper namespace="com.spring.mvc_mybatis.ch01.dao.UserDAO_ch1">  <!-- namespace="패키지명.인터페이스" -->
+		<!-- 일대일 매핑 : association -->
+		<!-- 방법1. association - resultMap => join문 -->
+		
+		
+	 </mapper>  

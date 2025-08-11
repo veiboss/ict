@@ -1,0 +1,13 @@
+package com.spring.mvc_mybatis.ch03.dao;
+
+
+import java.util.List;
+
+import com.spring.mvc_mybatis.ch03.dto.UserDTO_3;
+
+public interface UserDAO_ch03 {
+
+	public List<UserDTO_3> getboardInfo_1();
+	
+	public List<UserDTO_3> getboardInfo_2();
+}

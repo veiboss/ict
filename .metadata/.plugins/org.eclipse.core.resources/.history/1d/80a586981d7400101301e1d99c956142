@@ -1,0 +1,10 @@
+package com.spring.mvc_mybatis.ch01.dto;
+
+public class AddressDTO {
+
+	private String userAddress;
+
+}
+//
+//user_id 	 NUMBER(2),
+//user_address VARCHAR2(50),

@@ -1,0 +1,12 @@
+package com.spring.mvc_mybatis.ch01.dto;
+
+public class AddressDTO {
+
+	//멤버 변수
+	private int userId;
+	private String userAddress;
+
+}
+//
+//user_id 	 NUMBER(2),
+//user_address VARCHAR2(50),

@@ -1,0 +1,5 @@
+package com.spring.mvc_mybatis.ch03.dto;
+
+public class SearchDTO_3 {
+
+}

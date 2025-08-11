@@ -1,0 +1,10 @@
+package com.spring.mvc_mybatis.ch01.dto;
+
+public class UserDTO {
+
+		user_id 	NUMBER(2) PRIMARY KEY,
+		user_name   VARCHAR2(30),
+		reg_date    DATE
+
+	
+}

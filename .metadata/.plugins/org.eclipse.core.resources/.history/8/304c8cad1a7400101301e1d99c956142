@@ -1,0 +1,5 @@
+package com.spring.mvc_mybatis.dto;
+
+public class UserDTO {
+
+}

@@ -1,0 +1,22 @@
+package com.spring.mvc_mybatis.ch02.dao;
+
+import java.util.List;
+
+import com.spring.mvc_mybatis.ch01.dao.UserDAO_ch01;
+import com.spring.mvc_mybatis.ch01.dto.UserDTO;
+
+public class UserDAOImpl implements UserDAO_ch01{
+
+	@Override
+	public List<UserDTO> getAddressInfo_1() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<UserDTO> getAddressInfo_2() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

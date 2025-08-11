@@ -1,0 +1,16 @@
+package com.spring.mvc_mybatis.ch02.dao;
+
+import java.io.IOException;
+import java.sql.SQLException;
+import java.util.List;
+
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import org.springframework.ui.Model;
+
+public interface userDAO_ch02 {
+
+	public List<UserDTO_02> getboardInfo_1();
+}

@@ -1,0 +1,57 @@
+package com.spring.mvc_mybatis.ch03.service;
+
+import java.io.IOException;
+import java.util.List;
+
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.ui.Model;
+
+import com.spring.mvc_mybatis.ch03.dao.UserDAO_ch03;
+
+@Service
+public class UserServiceImpl_ch03 implements UserService_ch03{
+
+	@Autowired
+	private UserDAO_ch03 dao;
+
+	@Override
+	public void getSearchInfo_1(HttpServletRequest request, HttpServletResponse response, Model model)
+			throws ServletException, IOException {
+		System.out.println("서비스 - getSearchInfo_1");
+		
+		
+		
+	}
+
+	@Override
+	public void getSearchInfo_2(HttpServletRequest request, HttpServletResponse response, Model model)
+			throws ServletException, IOException {
+		
+	}
+
+	@Override
+	public void getSearchInfo_3(HttpServletRequest request, HttpServletResponse response, Model model)
+			throws ServletException, IOException {
+		
+	}
+
+	@Override
+	public void updateUser(HttpServletRequest request, HttpServletResponse response, Model model)
+			throws ServletException, IOException {
+		
+	}
+
+	@Override
+	public void getUserSearchInfo(HttpServletRequest request, HttpServletResponse response, Model model)
+			throws ServletException, IOException {
+		
+	}
+
+	}
+
+

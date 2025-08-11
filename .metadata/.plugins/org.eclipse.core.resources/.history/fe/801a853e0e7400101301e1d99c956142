@@ -1,0 +1,9 @@
+package com.spring.mvc_mybatis.controller;
+
+@Controller
+public class MyBatisController {
+	
+	@Autowired
+	private UserServiceImpl_ch1 service1;
+	
+}

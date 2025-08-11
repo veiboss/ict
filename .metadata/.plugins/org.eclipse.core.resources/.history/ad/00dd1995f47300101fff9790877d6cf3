@@ -1,0 +1,38 @@
+package com.spring.ajax_ict05.controller;
+
+import java.io.IOException;
+
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.spring.ajax_ict05.HomeController;
+import com.spring.ajax_ict05.service.SearchService;
+import com.spring.ajax_ict05.service.SearchServiceImpl;
+
+@Controller
+public class JQueryAjaxController {
+
+	@Autowired
+	private SearchServiceImpl service;
+
+	private static final Logger logger = LoggerFactory.getLogger(HomeController.class);
+	
+	@RequestMapping("/basic.jq")
+	public String basic(HttpServletRequest request, HttpServletResponse response, Model model)
+		throws ServletException, IOException{
+		logger.info("<<< url => /basic1.jq>>>");
+		
+		
+		return "";
+	}
+	
+	
+}
